@@ -3,9 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000B3D">
 <title>Run Your Own Pace</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👟</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Montserrat:wght@400;500&family=Fraunces:wght@400&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Montserrat:wght@400;500&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,13 +25,26 @@
 </svg>
 
 <header class="hd">
-  <div class="top"><a class="hm" href="#home">RUN</a><input class="search" aria-label="Search"><span id="au"></span></div>
-  <nav class="menu"><a href="#shoes">Shoes</a><a href="#apparel">Apparel</a><a href="#watches">Watches</a><a href="#gear">Gear</a><a href="#raceprep">Race Prep</a><a href="#checkout" id="bg" class="bagl">Bag (0)</a></nav>
+  <div class="hw">
+    <div class="top">
+      <a class="hm" href="#home" aria-label="Run Your Own Pace – home"><svg class="mk" viewBox="0 0 28 22" aria-hidden="true"><path d="M8 0h9l-8 22H0z" fill="#9DFF0F"/><path d="M19 0h9l-8 22h-9z" fill="#38B6FF"/></svg>RUN</a>
+      <input class="search" aria-label="Search" placeholder="Search shoes, watches, gear…">
+      <span id="au"></span>
+    </div>
+    <nav class="menu"><a href="#shoes">Shoes</a><a href="#apparel">Apparel</a><a href="#watches">Watches</a><a href="#gear">Gear</a><a href="#raceprep">Race Prep</a><a href="#checkout" id="bg" class="bagl">Bag (0)</a></nav>
+  </div>
 </header>
 
 <!-- HOME -->
 <section class="screen on" id="home">
   <div class="banner">
+    <div class="copy">
+      <span class="eyebrow">Road · Trail · Track</span>
+      <h1>RUN YOUR<br><span class="hl">OWN PACE.</span></h1>
+      <p class="lead">Racing flats, daily trainers, watches and race-day gear &mdash; everything you need to run at your own speed.</p>
+      <div class="cta"><a class="btn l" href="#shoes">Shop shoes</a><a class="btn g" href="#raceprep">Race prep</a></div>
+    </div>
+    <div class="bar b1"></div><div class="bar b2"></div>
     <svg class="runner" viewBox="0 0 140 190" aria-hidden="true">
       <circle cx="80" cy="22" r="13" fill="#C98F6B"/><path d="M62 14Q80 0 96 14Q90 8 62 14Z" fill="#2a1a10"/>
       <path d="M62 40 96 38 100 86 70 92Z" fill="#111"/>
@@ -37,14 +53,33 @@
       <path d="M70 88 106 84 108 104 66 110Z" fill="#111"/>
       <path d="M8 148 28 142 36 160 14 168Z" fill="#E0452F"/><path d="M96 152 126 150 130 170 100 172Z" fill="#E0452F"/>
     </svg>
-    <h1>RUN YOUR<br>OWN PACE.</h1>
-    <div class="bar b1"></div><div class="bar b2"></div>
   </div>
+
+  <div class="tick" aria-hidden="true">
+    <div class="tk">
+      <span>Run your own pace</span><i></i><span>Road</span><i></i><span>Trail</span><i></i><span>Track</span><i></i><span>Run your own pace</span><i></i><span>Road</span><i></i><span>Trail</span><i></i><span>Track</span><i></i>
+      <span>Run your own pace</span><i></i><span>Road</span><i></i><span>Trail</span><i></i><span>Track</span><i></i><span>Run your own pace</span><i></i><span>Road</span><i></i><span>Trail</span><i></i><span>Track</span><i></i>
+    </div>
+  </div>
+
+  <h2 class="sec">SHOP BY CATEGORY</h2>
+  <div class="cats">
+    <a class="cat" href="#shoes"><img src="images/adios-pro-4.png" alt="" loading="lazy"><span class="cl"><b>Shoes</b><i>→</i></span></a>
+    <a class="cat" href="#apparel"><img src="images/running-singlet.png" alt="" loading="lazy"><span class="cl"><b>Apparel</b><i>→</i></span></a>
+    <a class="cat" href="#watches"><img src="images/coros-pace-3.png" alt="" loading="lazy"><span class="cl"><b>Watches</b><i>→</i></span></a>
+    <a class="cat" href="#gear"><img src="images/hydration-vest.png" alt="" loading="lazy"><span class="cl"><b>Gear</b><i>→</i></span></a>
+    <a class="cat" href="#raceprep"><img src="images/energy-gels.png" alt="" loading="lazy"><span class="cl"><b>Race Prep</b><i>→</i></span></a>
+  </div>
+
   <div class="lower">
     <div class="best" onclick="location.hash='p-sl'">
       <h2>BEST BUY</h2>
-      <svg class="shoe" viewBox="0 0 400 200" style="--body:#111;--stripe:#fff;--sole:#151515;--sole2:#0a0a0a"><use href="#shoe"/></svg>
-      <div class="row"><b>Adidas Adizero SL</b><div class="adi">▲▲<br>adidas</div></div>
+      <div class="bshoe">
+        <img src="images/adizero-sl.png" alt="Adidas Adizero SL" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <svg class="shoe" viewBox="0 0 400 200" style="display:none;--body:#111;--stripe:#fff;--sole:#151515;--sole2:#0a0a0a"><use href="#shoe"/></svg>
+      </div>
+      <div class="row"><div><b>Adidas Adizero SL</b><small>Road · Daily training</small></div><div class="adi">▲▲<br>adidas</div></div>
+      <span class="go">View shoe →</span>
     </div>
     <div class="track">
       <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -58,6 +93,13 @@
       </svg>
       <div class="welcome">WELCOME<br>RUNNER</div>
     </div>
+  </div>
+
+  <div class="trust">
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg><b>Free shipping</b><small>Applied at checkout</small></div>
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><b>Promo code RUN10</b><small>10% off your bag</small></div>
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg><b>Secure checkout</b><small>Payments are encrypted</small></div>
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b>Race-day ready</b><small>Gels, belts &amp; balm</small></div>
   </div>
 </section>
 
@@ -74,6 +116,7 @@
 
 <!-- PRODUCT -->
 <section class="screen" id="product">
+  <a class="back" href="#shoes" onclick="if(history.length>1){history.back();return false}">← Back to shop</a>
   <div class="pwrap">
     <div class="pimg">
       <svg class="logo" id="lg" viewBox="0 0 260 200" aria-label="adidas"><path d="M10 100 52 20 78 20 36 100ZM60 100 102 20 128 20 86 100ZM110 100 152 20 178 20 136 100Z" transform="translate(30 -8) scale(1 .85)" fill="currentColor"/><text x="2" y="176" font-family="Outfit" font-weight="700" font-size="82" fill="currentColor" textLength="250">adidas</text></svg>
@@ -83,6 +126,11 @@
       <h1 id="pn"></h1>
       <p id="pd"></p>
       <button class="addbtn" id="ab" onclick="addBag()">ADD TO BAG</button>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Free shipping</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg>Use code RUN10 for 10% off</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Secure checkout</li>
+      </ul>
     </div>
   </div>
   <div class="specs">
@@ -123,8 +171,20 @@
 <section class="screen" id="done">
   <div class="pill"><h1>ORDER PLACED</h1></div>
   <div class="bag" id="dn"></div>
-  <div style="margin:24px 32px 50px"><a class="btn l" href="#shoes" style="text-decoration:none;display:inline-flex;align-items:center">Continue shopping</a></div>
+  <div class="donebtn"><a class="btn l" href="#shoes" style="text-decoration:none;display:inline-flex;align-items:center">Continue shopping</a></div>
 </section>
+
+<footer class="ft">
+  <div class="fw">
+    <div class="fb">
+      <a class="hm" href="#home"><svg class="mk" viewBox="0 0 28 22" aria-hidden="true"><path d="M8 0h9l-8 22H0z" fill="#9DFF0F"/><path d="M19 0h9l-8 22h-9z" fill="#38B6FF"/></svg>RUN</a>
+      <p>Run Your Own Pace &mdash; shoes, apparel, watches and race-day gear for every kind of runner.</p>
+    </div>
+    <div class="fc"><h4>Shop</h4><a href="#shoes">Shoes</a><a href="#apparel">Apparel</a><a href="#watches">Watches</a><a href="#gear">Gear</a><a href="#raceprep">Race Prep</a></div>
+    <div class="fc"><h4>Good to know</h4><span>Free shipping</span><span>Promo code RUN10 &ndash; 10% off</span><span>Secure checkout</span></div>
+  </div>
+  <div class="fl">© 2026 Run Your Own Pace</div>
+</footer>
 
 <div class="am" id="am" hidden>
   <div class="ab">
